@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE and OS specific files
+.vscode/
+.DS_Store
+
+# Machine Learning model binaries
+*.pkl
