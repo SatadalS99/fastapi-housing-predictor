@@ -1,4 +1,4 @@
-```markdown
+
 # California Housing Price Predictor API
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&logoColor=white)
