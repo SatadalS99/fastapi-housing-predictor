@@ -22,9 +22,8 @@ This project requires Python 3.10 or higher.
 
 **1. Clone the repository and navigate to the project directory:**
 ```bash
-git clone <your-github-repo-url>
-cd <your-repository-name>
-
+git clone https://github.com/SatadalS99/fastapi-housing-predictor.git
+cd fastapi-housing-predictor
 ```
 
 **2. Create and activate a virtual environment:**
