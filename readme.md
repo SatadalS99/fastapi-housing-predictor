@@ -74,5 +74,4 @@ Once the server is running, you can test the endpoint interactively.
 3. Click **Try it out** and provide a JSON payload representing the housing features.
 4. Click **Execute** to receive a real-time price prediction.
 
-```
 
