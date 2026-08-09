@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE and OS specific files
+.vscode/
+.DS_Store
+
+# Machine Learning model binaries
+# Note: It is best practice not to commit .pkl files directly to Git.
+# Users should generate the model locally by running train_model.py
+*.pkl
